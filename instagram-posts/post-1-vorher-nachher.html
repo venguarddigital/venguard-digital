@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1080px;
+    height: 1080px;
+    background: #0A0A0A;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Grid background */
+  body::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  /* Glow top */
+  .glow-top {
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 400px;
+    background: radial-gradient(ellipse, rgba(0,212,255,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* Glow bottom */
+  .glow-bottom {
+    position: absolute;
+    bottom: -100px;
+    right: -100px;
+    width: 500px;
+    height: 400px;
+    background: radial-gradient(ellipse, rgba(139,92,246,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 70px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    border-radius: 50px;
+    border: 1px solid rgba(0,212,255,0.2);
+    background: rgba(0,212,255,0.06);
+    color: #00D4FF;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: fit-content;
+    margin-bottom: 40px;
+  }
+
+  .badge::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: #00D4FF;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,212,255,0.8);
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 72px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #00D4FF, #8B5CF6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .divider {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #00D4FF, #8B5CF6);
+    border-radius: 2px;
+    margin-bottom: 30px;
+  }
+
+  .comparison {
+    display: flex;
+    gap: 30px;
+    flex: 1;
+    align-items: center;
+  }
+
+  .comp-box {
+    flex: 1;
+    height: 320px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .comp-old {
+    background: #111;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .comp-old .icon { font-size: 80px; opacity: 0.4; }
+  .comp-old .label {
+    font-size: 18px;
+    color: #606060;
+    font-weight: 600;
+  }
+
+  .comp-new {
+    background: linear-gradient(135deg, rgba(0,212,255,0.08), rgba(139,92,246,0.08));
+    border: 1px solid rgba(0,212,255,0.2);
+  }
+
+  .comp-new .icon { font-size: 80px; }
+  .comp-new .label {
+    font-size: 18px;
+    color: #00D4FF;
+    font-weight: 700;
+  }
+
+  .arrow {
+    font-size: 40px;
+    color: #00D4FF;
+    flex-shrink: 0;
+  }
+
+  .logo-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 30px;
+  }
+
+  .logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.5px;
+  }
+
+  .logo span { color: #00D4FF; }
+
+  .website {
+    font-size: 15px;
+    color: #606060;
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+  <div class="glow-top"></div>
+  <div class="glow-bottom"></div>
+  <div class="container">
+    <div class="badge">Webdesign</div>
+    <h1>Deine Website<br>verdient ein <span class="gradient-text">Upgrade.</span></h1>
+    <div class="divider"></div>
+
+    <div class="comparison">
+      <div class="comp-box comp-old">
+        <div class="icon">😐</div>
+        <div class="label">Veraltet & langsam</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="comp-box comp-new">
+        <div class="icon">🚀</div>
+        <div class="label">Modern & schnell</div>
+      </div>
+    </div>
+
+    <div class="logo-bar">
+      <div class="logo">Venguard<span>.</span></div>
+      <div class="website">venguard-digital.netlify.app</div>
+    </div>
+  </div>
+</body>
+</html>

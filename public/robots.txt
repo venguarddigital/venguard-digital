@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://venguarddigital.com/sitemap.xml

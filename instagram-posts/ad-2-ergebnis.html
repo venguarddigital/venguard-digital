@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1080px;
+    height: 1080px;
+    background: #0A0A0A;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+  }
+
+  body::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .glow {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    height: 600px;
+    background: radial-gradient(ellipse, rgba(0,212,255,0.1) 0%, rgba(139,92,246,0.05) 50%, transparent 70%);
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 70px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border-radius: 50px;
+    border: 1px solid rgba(0,212,255,0.25);
+    background: rgba(0,212,255,0.08);
+    color: #00D4FF;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    width: fit-content;
+    margin-bottom: 40px;
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 68px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #00D4FF, #8B5CF6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .subtitle {
+    font-size: 21px;
+    color: #A0A0A0;
+    line-height: 1.6;
+    margin-bottom: 50px;
+    max-width: 600px;
+  }
+
+  .checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 50px;
+  }
+
+  .check-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #D0D0D0;
+  }
+
+  .check-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(0,212,255,0.15), rgba(139,92,246,0.15));
+    border: 1px solid rgba(0,212,255,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00D4FF;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .cta-bar {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 40px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #00D4FF, #8B5CF6);
+    color: #000;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .cta-sub {
+    font-size: 15px;
+    color: #606060;
+  }
+
+  .logo-bar {
+    position: absolute;
+    bottom: 50px;
+    left: 70px;
+    right: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 2;
+  }
+
+  .logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+  }
+
+  .logo span { color: #00D4FF; }
+
+  .website {
+    font-size: 15px;
+    color: #606060;
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="container">
+    <div class="badge">🎯 Mehr Kunden online</div>
+    <h1>Deine Website<br>sollte <span class="gradient-text">Kunden bringen.</span></h1>
+    <p class="subtitle">Nicht nur gut aussehen — sondern Ergebnisse liefern. Wir bauen Websites, die verkaufen.</p>
+
+    <div class="checklist">
+      <div class="check-item">
+        <div class="check-icon">✓</div>
+        Modernes Design das Vertrauen schafft
+      </div>
+      <div class="check-item">
+        <div class="check-icon">✓</div>
+        Blitzschnelle Ladezeiten
+      </div>
+      <div class="check-item">
+        <div class="check-icon">✓</div>
+        SEO-optimiert für Google
+      </div>
+      <div class="check-item">
+        <div class="check-icon">✓</div>
+        Fertig in 1–2 Wochen
+      </div>
+    </div>
+
+    <div class="cta-bar">
+      <div class="cta-button">Gratis Erstgespräch →</div>
+      <div class="cta-sub">Unverbindlich & kostenlos</div>
+    </div>
+
+    <div class="logo-bar">
+      <div class="logo">Venguard<span>.</span></div>
+      <div class="website">venguard-digital.netlify.app</div>
+    </div>
+  </div>
+</body>
+</html>
